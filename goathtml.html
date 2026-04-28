@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Rating Pro</title>
+    <link rel="stylesheet" href="C:\Users\HP\Desktop\goatproject\goatcss.css">
+</head>
+<body>
+
+    <h1>Movie Rating</h1>
+    
+    <div class="banner-container">
+        <img src="C:\Users\HP\Desktop\goatproject\banner.jpg.jpg" alt="My Movie Banner">
+    </div>
+
+    <table id="movieTable">
+        <thead>
+            <tr>
+                <th>Movie Title</th>
+                <th>User Rating</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Inception</td>
+                <td>9/10</td>
+            </tr>
+            <tr>
+                <td>Interstellar</td>
+                <td>10/10</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="form-box">
+        <h3>Add New Rating</h3>
+        <label>Movie Name:</label>
+        <input type="text" id="movieName" placeholder="Enter title...">
+        
+        <label>Rating (1-10):</label>
+        <input type="number" id="movieRating" min="1" max="10">
+        
+        <button type="button" onclick="addRow()">Add to Table</button>
+    </div>
+
+    <script src="C:\Users\HP\Desktop\goatproject\goatjs.js"></script>
+</body>
+</html>
